@@ -11,7 +11,7 @@ uv = "0.13.5"
 sops = "3.13.3"
 shellcheck = "0.11.0"
 actionlint = "1.7.12"
-node = "26.13.1"
+node = "26.14.0"
 "npm:markdownlint-cli2" = "0.24.2"
 fnox = { version = "v1.50.0", workflow = "release.yml" }
 vault = "2.2.2"
