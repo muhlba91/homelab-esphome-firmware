@@ -11,6 +11,6 @@ uv = "0.13.5"
 sops = "3.13.3"
 shellcheck = "0.12.0"
 actionlint = "1.7.12"
-rumdl = "v0.4.1"
+rumdl = "v0.4.2"
 fnox = { version = "v1.52.0", workflow = "release.yml" }
 vault = "2.2.2"
